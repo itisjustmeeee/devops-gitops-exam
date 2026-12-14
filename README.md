@@ -1,2 +1,2 @@
 # devops-gitops-exam
-Manual change
+Managed by Terraform
